@@ -1,0 +1,12 @@
+{"type":"start","ascii_mode":true}
+{"is_up":false,"type":"key","mods":0,"scan":0,"ch":"w","is_repeat":false,"windows_key":false,"ascii_mode":true,"t_ns":7000000000,"vk":87}
+{"is_up":false,"type":"key","mods":0,"scan":0,"ch":"o","is_repeat":false,"windows_key":false,"ascii_mode":true,"t_ns":7500000000,"vk":79}
+{"is_up":false,"type":"key","mods":0,"scan":0,"ch":"n","is_repeat":false,"windows_key":false,"ascii_mode":true,"t_ns":7580000000,"vk":78}
+{"is_up":false,"type":"key","mods":0,"scan":0,"ch":"i","is_repeat":false,"windows_key":false,"ascii_mode":true,"t_ns":7660000000,"vk":73}
+{"is_up":false,"type":"key","mods":0,"scan":0,"ch":"h","is_repeat":false,"windows_key":false,"ascii_mode":true,"t_ns":7740000000,"vk":72}
+{"is_up":false,"type":"key","mods":0,"scan":0,"ch":"a","is_repeat":false,"windows_key":false,"ascii_mode":true,"t_ns":7820000000,"vk":65}
+{"is_up":false,"type":"key","mods":0,"scan":0,"ch":"o","is_repeat":false,"windows_key":false,"ascii_mode":true,"t_ns":7900000000,"vk":79}
+{"is_up":false,"type":"key","mods":1,"scan":42,"ch":null,"is_repeat":false,"windows_key":false,"ascii_mode":true,"t_ns":8040000000,"vk":16}
+{"is_up":true,"type":"key","mods":0,"scan":42,"ch":null,"is_repeat":false,"windows_key":false,"ascii_mode":true,"t_ns":8080000000,"vk":16}
+{"gap_ns":140000000,"type":"trigger","letters":"nihao","log_variance":0.55,"timing_boundary":2,"run_text":"wonihao","ascii_mode":true,"t_ns":8040000000,"reliable":true}
+{"trigger_index":0,"type":"label","label":"convert"}

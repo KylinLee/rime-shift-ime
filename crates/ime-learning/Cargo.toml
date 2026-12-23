@@ -1,0 +1,15 @@
+[package]
+name = "rime-shift-ime-learning"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "rime-shift-ime-learning"
+path = "src/main.rs"
+
+[dependencies]
+intent-core = { path = "../intent-core" }
+windows.workspace = true
+windows-core.workspace = true

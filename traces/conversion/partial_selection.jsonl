@@ -1,0 +1,19 @@
+{"type":"start","ascii_mode":true}
+{"type":"key","t_ns":0,"vk":78,"scan":0,"mods":0,"ch":"n","is_up":false,"is_repeat":false,"ascii_mode":true}
+{"type":"key","t_ns":80000000,"vk":73,"scan":0,"mods":0,"ch":"i","is_up":false,"is_repeat":false,"ascii_mode":true}
+{"type":"key","t_ns":160000000,"vk":72,"scan":0,"mods":0,"ch":"h","is_up":false,"is_repeat":false,"ascii_mode":true}
+{"type":"key","t_ns":240000000,"vk":65,"scan":0,"mods":0,"ch":"a","is_up":false,"is_repeat":false,"ascii_mode":true}
+{"type":"key","t_ns":320000000,"vk":79,"scan":0,"mods":0,"ch":"o","is_up":false,"is_repeat":false,"ascii_mode":true}
+{"type":"key","t_ns":400000000,"vk":83,"scan":0,"mods":0,"ch":"s","is_up":false,"is_repeat":false,"ascii_mode":true}
+{"type":"key","t_ns":480000000,"vk":72,"scan":0,"mods":0,"ch":"h","is_up":false,"is_repeat":false,"ascii_mode":true}
+{"type":"key","t_ns":560000000,"vk":73,"scan":0,"mods":0,"ch":"i","is_up":false,"is_repeat":false,"ascii_mode":true}
+{"type":"key","t_ns":640000000,"vk":74,"scan":0,"mods":0,"ch":"j","is_up":false,"is_repeat":false,"ascii_mode":true}
+{"type":"key","t_ns":720000000,"vk":73,"scan":0,"mods":0,"ch":"i","is_up":false,"is_repeat":false,"ascii_mode":true}
+{"type":"key","t_ns":800000000,"vk":69,"scan":0,"mods":0,"ch":"e","is_up":false,"is_repeat":false,"ascii_mode":true}
+{"type":"key","t_ns":920000000,"vk":16,"scan":42,"mods":1,"ch":null,"is_up":false,"is_repeat":false,"ascii_mode":true}
+{"type":"key","t_ns":960000000,"vk":16,"scan":42,"mods":0,"ch":null,"is_up":true,"is_repeat":false,"ascii_mode":true}
+{"type":"key","t_ns":1040000000,"vk":50,"scan":0,"mods":0,"ch":"2","is_up":false,"is_repeat":false,"ascii_mode":false}
+{"type":"state","t_ns":1040000000,"preedit":"你好shi jie","candidates":["世界","师姐","时节","视界","十届"],"highlighted":0,"commit":null,"ascii_mode":false}
+{"type":"key","t_ns":1120000000,"vk":49,"scan":0,"mods":0,"ch":"1","is_up":false,"is_repeat":false,"ascii_mode":false}
+{"type":"state","t_ns":1120000000,"preedit":"","candidates":[],"highlighted":0,"commit":"你好世界","ascii_mode":false}
+{"type":"expect","document":"你好世界","preedit":"","candidates":[],"ascii_mode":false}

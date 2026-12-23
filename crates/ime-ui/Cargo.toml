@@ -1,0 +1,17 @@
+[package]
+name = "rime-shift-ime-ui"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "rime-shift-ime-ui"
+path = "src/main.rs"
+
+[dependencies]
+flume = "0.11"
+gpui = "=0.2.2"
+raw-window-handle = "0.6"
+ui-protocol = { path = "../ui-protocol" }
+windows.workspace = true

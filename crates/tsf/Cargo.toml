@@ -1,0 +1,18 @@
+[package]
+name = "rime-shift-ime-tsf"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[lib]
+name = "rime_shift_ime_tsf"
+crate-type = ["cdylib"]
+
+[dependencies]
+intent-core = { path = "../intent-core" }
+rime-core = { path = "../rime-core" }
+serde_json = "1"
+ui-protocol = { path = "../ui-protocol" }
+windows.workspace = true
+windows-core.workspace = true

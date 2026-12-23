@@ -1,0 +1,5 @@
+{"type":"start","ascii_mode":true}
+{"type":"key","t_ns":0,"vk":16,"scan":42,"mods":1,"ch":null,"is_up":false,"is_repeat":false,"ascii_mode":true}
+{"type":"key","t_ns":40000000,"vk":187,"scan":0,"mods":1,"ch":"+","is_up":false,"is_repeat":false,"ascii_mode":true}
+{"type":"key","t_ns":80000000,"vk":16,"scan":42,"mods":1,"ch":null,"is_up":true,"is_repeat":false,"ascii_mode":true}
+{"type":"expect","document":"+","preedit":"","candidates":[],"ascii_mode":true}

@@ -1,0 +1,10 @@
+{"type":"start","ascii_mode":false}
+{"type":"key","t_ns":0,"vk":78,"scan":0,"mods":0,"ch":"n","is_up":false,"is_repeat":false,"ascii_mode":false}
+{"type":"key","t_ns":80000000,"vk":73,"scan":0,"mods":0,"ch":"i","is_up":false,"is_repeat":false,"ascii_mode":false}
+{"type":"key","t_ns":160000000,"vk":72,"scan":0,"mods":0,"ch":"h","is_up":false,"is_repeat":false,"ascii_mode":false}
+{"type":"key","t_ns":240000000,"vk":65,"scan":0,"mods":0,"ch":"a","is_up":false,"is_repeat":false,"ascii_mode":false}
+{"type":"key","t_ns":320000000,"vk":79,"scan":0,"mods":0,"ch":"o","is_up":false,"is_repeat":false,"ascii_mode":false}
+{"type":"key","t_ns":400000000,"vk":16,"scan":42,"mods":1,"ch":null,"is_up":false,"is_repeat":false,"ascii_mode":false}
+{"type":"key","t_ns":440000000,"vk":16,"scan":42,"mods":0,"ch":null,"is_up":true,"is_repeat":false,"ascii_mode":false}
+{"type":"state","t_ns":440000000,"preedit":"","candidates":[],"highlighted":0,"commit":"nihao","ascii_mode":true}
+{"type":"expect","document":"nihao","preedit":"","candidates":[],"ascii_mode":true}

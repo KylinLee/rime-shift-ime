@@ -1,0 +1,6 @@
+{"type":"start","ascii_mode":false}
+{"type":"key","t_ns":0,"vk":188,"scan":0,"mods":0,"ch":",","is_up":false,"is_repeat":false,"ascii_mode":false}
+{"type":"state","t_ns":0,"preedit":"","candidates":[],"highlighted":0,"commit":"，","ascii_mode":false}
+{"type":"key","t_ns":80000000,"vk":190,"scan":0,"mods":0,"ch":".","is_up":false,"is_repeat":false,"ascii_mode":false}
+{"type":"state","t_ns":80000000,"preedit":"","candidates":[],"highlighted":0,"commit":"。","ascii_mode":false}
+{"type":"expect","document":"，。","preedit":"","candidates":[],"ascii_mode":false}

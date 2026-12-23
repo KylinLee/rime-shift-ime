@@ -1,0 +1,13 @@
+[package]
+name = "tsf-smoke"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "tsf-smoke"
+path = "src/main.rs"
+
+[dependencies]
+windows.workspace = true

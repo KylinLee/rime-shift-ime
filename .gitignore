@@ -1,0 +1,10 @@
+.codegraph/
+
+dist/
+target/
+out/
+third_party/downloads/
+third_party/rime/
+third_party/rime-data/
+third_party/Windows-classic-samples/
+traces/real/
